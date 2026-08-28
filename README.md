@@ -1,4 +1,4 @@
-# test-artifact
+# omega-test
 
 A single-page Vite site whose entire purpose is to be pushed at.
 
