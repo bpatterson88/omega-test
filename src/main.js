@@ -31,6 +31,7 @@ const reactions = [
   'this counts as testing, technically.',
   'please deploy responsibly.',
   'you again?',
+  'poke count is not a KPI.',
 ]
 
 let i = 0
